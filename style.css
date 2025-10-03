@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face{
+    font-family: a;
+    src: url(fonts/a.woff2);
+}
+
+
+@font-face{
+    font-family: a;
+    src: url(fonts/b.woff2);
+}
+@font-face{
+    font-family: a;
+    src: url(fonts/c.ttf);
+}
+
+@font-face{
+    font-family: a;
+    src: url(fonts/d.ttf);
+}
+
+html , body{
+    height: 100%;
+    width: 100%;
+    /* background-color: blue; only for check */
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+}
+
+.nav{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.68);
+    gap: 1%;
+    height: auto;
+    width: 100%;
+    padding: 10px 0px;
+    
+
+}
+.nav a{
+    text-decoration: none;
+    font-weight: 300;
+
+    font-size:small;
+    color: white;
+    font-family: d;
+}
+
+.upper{
+    padding: 10px 0px 0px 0px;
+}
+.upper h1{
+    text-align: center;
+    font-size: 10vh;
+    font-family: d;
+}
+.upper h3{
+    text-align: center;
+    font-size: 4vh;
+    font-family: d;
+    font-weight: 300;
+}
+.upper .btn{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+.upper .btn button{
+    padding: 5px 20px;
+    border-radius:50px;
+    font-family: d;
+    font-size: 100%;
+}
+.upper .btn .ln{
+    background-color: rgba(0, 0, 255, 0.765);
+    border: none;
+}
+.upper .btn .buy{
+    border: 2px solid blue;
+    color: blue;
+    background-color: transparent;
+}
+
+.center{
+    height: 100%; 
+    /* in next commit we need to change height to 50%  */
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_mediumtall_2x.jpg);
+    background-position: center;
+    background-size: cover;
+}
